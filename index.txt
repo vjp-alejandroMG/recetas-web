@@ -7,3 +7,4 @@ Ingredientes: masa, manzanas, azúcar
 Ingredientes: masa, manzanas, azúcar, aceite de coco
 Versión vegana adaptada
 >>>>>>> version-vegana
+NOTA: Añadir vídeo del horneado próximamente
